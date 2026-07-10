@@ -6,6 +6,5 @@ pub fn read_json(path: &str) -> Value {
     let reader = BufReader::new(file);
 
     let data:Value = serde_json::from_reader(reader).unwrap();
-
     return data; 
 }
