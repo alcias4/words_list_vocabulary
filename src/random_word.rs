@@ -34,12 +34,12 @@ fn rand_word(path: &str) {
     let word = match list_words.iter().choose(&mut rng) {
         Some(value) => value.clone(),
         None => {
-            println!("El objeto está vacío");
+            println!("the empty object");
             return;
         }    
     };
 
 
-    println!(" word: {}\n spanish: {}\n pronuntation: {}\n latam: {}\n", word.0, word.1["espanol"], word.1["pronunciacion"]["diccionario_ipa"]  , word.1["pronunciacion"]["latina_aproximada"] );
+    println!(" word: {}\n spanish: {}\n pronunciation: {}\n latam: {}\n", word.0, word.1["espanol"], word.1["pronunciacion"]["diccionario_ipa"]  , word.1["pronunciacion"]["latina_aproximada"] );
 }
 

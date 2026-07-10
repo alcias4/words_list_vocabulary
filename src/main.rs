@@ -4,6 +4,7 @@
 
 mod  read_json;
 mod random_word;
+mod sequence_words;
 
 fn main() {
     let path = "data/vocabulary.json";
@@ -20,6 +21,7 @@ fn main() {
 
         match opt {
             1 => random_word::loop_random_word(path),
+            2 => sequence_words::sequence_words(path),
             3 => break,
             _ => println!("Error number"),
         }
